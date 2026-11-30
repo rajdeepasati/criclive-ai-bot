@@ -12,74 +12,74 @@
       "dates": "Nov 28 - Dec 19"
     },
     {
+      "month": "NOVEMBER - DECEMBER 2026",
+      "name": "New Zealand tour of West Indies 2026",
+      "dates": "Nov 15 - Dec 05"
+    },
+    {
       "month": "DECEMBER 2026",
-      "name": "Pakistan tour of New Zealand 2026",
-      "dates": "Dec 03 - Dec 22"
+      "name": "Pakistan tour of Sri Lanka 2026",
+      "dates": "Dec 01 - Dec 20"
     },
     {
-      "month": "DECEMBER 2026 - JANUARY 2027",
-      "name": "Sri Lanka tour of India 2026-27",
-      "dates": "Dec 20 - Jan 10"
+      "month": "DECEMBER 2026",
+      "name": "Bangladesh tour of Zimbabwe 2026",
+      "dates": "Dec 10 - Dec 28"
     },
     {
-      "month": "JANUARY 2027",
-      "name": "West Indies tour of Bangladesh 2027",
-      "dates": "Jan 05 - Jan 25"
-    },
-    {
-      "month": "JANUARY - FEBRUARY 2027",
-      "name": "Big Bash League 2026-27",
-      "dates": "Dec 15 - Jan 28"
+      "month": "DECEMBER 2026",
+      "name": "Afghanistan tour of UAE 2026",
+      "dates": "Dec 15 - Dec 30"
     }
   ],
   "wtc": [
     {
       "rank": 1,
-      "team": "Australia",
-      "m": 12,
-      "w": 8,
-      "l": 3,
+      "team": "India",
+      "m": 14,
+      "w": 9,
+      "l": 4,
       "pct": "66.67%"
     },
     {
       "rank": 2,
-      "team": "India",
-      "m": 13,
-      "w": 8,
+      "team": "Australia",
+      "m": 14,
+      "w": 9,
       "l": 4,
-      "pct": "61.54%"
+      "pct": "65.48%"
     },
     {
       "rank": 3,
       "team": "Sri Lanka",
-      "m": 9,
-      "w": 5,
+      "m": 10,
+      "w": 6,
       "l": 4,
-      "pct": "55.56%"
+      "pct": "60.00%"
     },
     {
       "rank": 4,
-      "team": "South Africa",
-      "m": 8,
-      "w": 4,
-      "l": 3,
-      "pct": "54.17%"
+      "team": "New Zealand",
+      "m": 11,
+      "w": 6,
+      "l": 5,
+      "pct": "54.55%"
     },
     {
       "rank": 5,
-      "team": "New Zealand",
-      "m": 10,
-      "w": 5,
-      "l": 5,
+      "team": "England",
+      "m": 18,
+      "w": 9,
+      "l": 8,
       "pct": "50.00%"
     },
     {
       "rank": 6,
-      "team": "England",
-      "m": 14,
-      "w": 6,
-      "l": 7,
-      "pct": "42.86%"
+      "team": "South Africa",
+      "m": 8,
+      "w": 4,
+      "l": 4,
+      "pct": "50.00%"
     }
   ],
   "players": [
@@ -89,7 +89,7 @@
       "role": "Batter",
       "runs": "27,100+",
       "avg": "53.2",
-      "sr": "93.2"
+      "sr": "93.5"
     },
     {
       "name": "Rohit Sharma",
@@ -97,7 +97,7 @@
       "role": "Batter",
       "runs": "19,500+",
       "avg": "48.8",
-      "sr": "92.1"
+      "sr": "92.2"
     },
     {
       "name": "Jasprit Bumrah",
@@ -112,7 +112,7 @@
       "team": "ENG",
       "role": "Batter",
       "runs": "20,200+",
-      "avg": "49.5",
+      "avg": "49.8",
       "sr": "86.4"
     },
     {
@@ -120,54 +120,54 @@
       "team": "AUS",
       "role": "Batter",
       "runs": "16,800+",
-      "avg": "55.8",
-      "sr": "79.5"
+      "avg": "54.1",
+      "sr": "79.8"
     },
     {
-      "name": "Pat Cummins",
-      "team": "AUS",
-      "role": "Bowler",
-      "runs": "500+ Wkts",
-      "avg": "22.4",
-      "sr": "4.7 Econ"
+      "name": "Kane Williamson",
+      "team": "NZ",
+      "role": "Batter",
+      "runs": "18,400+",
+      "avg": "50.3",
+      "sr": "81.2"
     }
   ],
   "schedule": [
     {
       "series": "The Ashes 2026-27",
-      "match": "Australia vs England, 1st Test",
+      "match": "Australia vs England",
       "date": "26 Nov 2026, 05:30 AM IST",
       "venue": "Perth Stadium, Perth"
     },
     {
       "series": "India tour of South Africa 2026",
-      "match": "South Africa vs India, 1st ODI",
+      "match": "South Africa vs India",
       "date": "28 Nov 2026, 01:30 PM IST",
       "venue": "SuperSport Park, Centurion"
     },
     {
+      "series": "Pakistan tour of Sri Lanka 2026",
+      "match": "Sri Lanka vs Pakistan",
+      "date": "01 Dec 2026, 10:00 AM IST",
+      "venue": "R. Premadasa Stadium, Colombo"
+    },
+    {
+      "series": "New Zealand tour of West Indies 2026",
+      "match": "West Indies vs New Zealand",
+      "date": "02 Dec 2026, 07:00 PM IST",
+      "venue": "Kensington Oval, Barbados"
+    },
+    {
       "series": "India tour of South Africa 2026",
-      "match": "South Africa vs India, 2nd ODI",
-      "date": "01 Dec 2026, 01:30 PM IST",
+      "match": "South Africa vs India",
+      "date": "03 Dec 2026, 05:00 PM IST",
       "venue": "Wanderers Stadium, Johannesburg"
     },
     {
-      "series": "Pakistan tour of New Zealand 2026",
-      "match": "New Zealand vs Pakistan, 1st T20I",
-      "date": "03 Dec 2026, 11:30 AM IST",
-      "venue": "Eden Park, Auckland"
-    },
-    {
       "series": "The Ashes 2026-27",
-      "match": "Australia vs England, 2nd Test",
-      "date": "04 Dec 2026, 09:30 AM IST",
+      "match": "Australia vs England",
+      "date": "04 Dec 2026, 09:00 AM IST",
       "venue": "Adelaide Oval, Adelaide"
-    },
-    {
-      "series": "India tour of South Africa 2026",
-      "match": "South Africa vs India, 3rd ODI",
-      "date": "04 Dec 2026, 01:30 PM IST",
-      "venue": "Newlands, Cape Town"
     }
   ],
   "rankings": {
@@ -187,27 +187,27 @@
         },
         {
           "rank": 3,
-          "name": "Daryl Mitchell",
-          "team": "NZ",
-          "pts": 768
+          "name": "Harry Brook",
+          "team": "ENG",
+          "pts": 838
         },
         {
           "rank": 4,
-          "name": "Steve Smith",
-          "team": "AUS",
-          "pts": 757
+          "name": "Yashasvi Jaiswal",
+          "team": "IND",
+          "pts": 822
         },
         {
           "rank": 5,
-          "name": "Yashasvi Jaiswal",
-          "team": "IND",
-          "pts": 741
+          "name": "Steve Smith",
+          "team": "AUS",
+          "pts": 818
         },
         {
           "rank": 6,
           "name": "Virat Kohli",
           "team": "IND",
-          "pts": 730
+          "pts": 790
         }
       ],
       "odi": [
@@ -237,15 +237,15 @@
         },
         {
           "rank": 5,
-          "name": "Daryl Mitchell",
-          "team": "NZ",
-          "pts": 715
+          "name": "Harry Tector",
+          "team": "IRE",
+          "pts": 725
         },
         {
           "rank": 6,
-          "name": "Harry Tector",
-          "team": "IRE",
-          "pts": 706
+          "name": "Daryl Mitchell",
+          "team": "NZ",
+          "pts": 715
         }
       ],
       "t20": [
@@ -297,21 +297,21 @@
         },
         {
           "rank": 2,
-          "name": "Natalie Sciver-Brunt",
+          "name": "Nat Sciver-Brunt",
           "team": "ENG",
           "pts": 760
         },
         {
           "rank": 3,
-          "name": "Beth Mooney",
-          "team": "AUS",
+          "name": "Smriti Mandhana",
+          "team": "IND",
           "pts": 745
         },
         {
           "rank": 4,
-          "name": "Smriti Mandhana",
-          "team": "IND",
-          "pts": 738
+          "name": "Chamari Athapaththu",
+          "team": "SL",
+          "pts": 720
         },
         {
           "rank": 5,
@@ -321,9 +321,9 @@
         },
         {
           "rank": 6,
-          "name": "Chamari Athapaththu",
-          "team": "SL",
-          "pts": 695
+          "name": "Beth Mooney",
+          "team": "AUS",
+          "pts": 705
         }
       ],
       "t20": [
@@ -337,31 +337,31 @@
           "rank": 2,
           "name": "Tahlia McGrath",
           "team": "AUS",
-          "pts": 748
+          "pts": 740
         },
         {
           "rank": 3,
           "name": "Hayley Matthews",
           "team": "WI",
-          "pts": 732
+          "pts": 725
         },
         {
           "rank": 4,
           "name": "Laura Wolvaardt",
           "team": "SA",
-          "pts": 720
+          "pts": 715
         },
         {
           "rank": 5,
           "name": "Smriti Mandhana",
           "team": "IND",
-          "pts": 715
+          "pts": 708
         },
         {
           "rank": 6,
-          "name": "Alyssa Healy",
-          "team": "AUS",
-          "pts": 702
+          "name": "Suzie Bates",
+          "team": "NZ",
+          "pts": 690
         }
       ]
     }
